@@ -1,0 +1,47 @@
+name: music_player
+description: Local Music Player - Clean Architecture with BLoC
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_bloc: ^8.1.3
+  bloc: ^8.1.2
+  equatable: ^2.0.5
+
+  # Audio Player
+  just_audio: ^0.9.36
+  audio_session: ^0.1.18
+
+  # Audio metadata (on_audio_query o'rniga - AGP 8+ bilan mos)
+  audiotags: ^1.4.1
+
+  # File System & Permissions
+  permission_handler: ^11.0.1
+
+  # DI
+  get_it: ^7.6.4
+
+  # Utils
+  dartz: ^0.10.1
+  path_provider: ^2.1.2
+
+  # Home Screen Widget
+  home_widget: ^0.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  bloc_test: ^9.1.5
+  mockito: ^5.4.3
+  build_runner: ^2.4.6
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
